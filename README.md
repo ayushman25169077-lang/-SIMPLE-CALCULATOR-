@@ -41,22 +41,31 @@ Python-Simple-Calculator/
 
 <h2>🚀 How to Run</h2>
 
-Step 1: Clone the repository.
+## 🚀 How to Run
 
-bash
+### 1. Clone the repository
+
+```bash
 git clone https://github.com/YOUR-USERNAME/Python-Simple-Calculator.git
+```
 
+Replace `YOUR-USERNAME` with your GitHub username.
 
-Step 2: Open the project folder.
+### 2. Open the project folder
 
-bash
+```bash
 cd Python-Simple-Calculator
+```
 
+### 3. Run the Python program
 
-Step 3: Run the Python file.
-
-bash
+```bash
 python calculator.py
+```
+
+### 4. Start using the calculator!
+
+Enter two numbers and choose an operator (+, -, *, /) to perform calculations.
 
 <h2>💻 Example Output</h2>
 
