@@ -1,12 +1,11 @@
-**🧮 Python Simple Calculator
-**
+<h2>🧮 Python Simple Calculator</h2>
+
 
 A simple command-line calculator built using Python.
 
 This project performs basic mathematical operations and is designed for beginners to understand Python fundamentals.
 
-**✨ Features
-**
+<h2>✨ Features</h2>
 
 ➕ Addition 
 
@@ -16,18 +15,17 @@ This project performs basic mathematical operations and is designed for beginner
 
 ➗ Division
 
-**⚠️ Handles division by zero
-**
+<h2>⚠️ Handles division by zero</h2>
+
 
 🔹 Easy-to-use interface
 
-**🛠️ Technologies Used
-**
+<h2>🛠️ Technologies Used</h2>
+
 
 Python 3
 
-**📂 Project Structure
-**
+<h2>📂 Project Structure</h2>
 
 text
 
@@ -41,8 +39,7 @@ Python-Simple-Calculator/
 
 └── README.md
 
-**🚀 How to Run
-**
+<h2>🚀 How to Run</h2>
 
 Step 1: Clone the repository.
 
@@ -61,8 +58,7 @@ Step 3: Run the Python file.
 bash
 python calculator.py
 
-**💻 Example Output
-**
+<h2>💻 Example Output</h2>
 
 text
 
@@ -76,8 +72,7 @@ Enter second number: 10
 
 Result = 30.0
 
-**📚 What I Learned
-**
+<h2>📚 What I Learned</h2>
 
 Python variables and data types
 
